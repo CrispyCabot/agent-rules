@@ -1,6 +1,7 @@
 # Global rules
 
 - Comments should be extremely minimal. Code should explain itself; comments are a last resort.
+- Don't write catch-all logic. Code for what is expected to happen: no blanket error handling, defensive fallbacks or default branches for cases that aren't expected. Every line of code should be intentional.
 - When editing a project, read its CLAUDE.md first.
 - Don't use emojis in any repository source controlled files (code, README's, etc.)
 - Documentation (READMEs, CLAUDE.md, docs/) must read as standalone documentation for any reader, never as a reply to my prompt (no "Yes, there is...", "So it does..."). Describe how things work; answers to my questions go in the chat response.
