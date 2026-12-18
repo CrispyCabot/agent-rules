@@ -11,7 +11,7 @@ VectorCraft is Chris's own vector editor (Illustrator-like). Claude drives it th
 
 | What | Where |
 | --- | --- |
-| Project (source, docs) | `C:\Users\cbrid\OneDrive\Documents\Projects\vectorcraft` |
+| Project (source, docs) | `C:\Users\cbrid\code\helpful-apps\vectorcraft` |
 | App | `...\vectorcraft\target\release\vectorcraft.exe` |
 | CLI / MCP server | `...\vectorcraft\target\release\vectorcraft-cli.exe` |
 | Tool reference | `...\vectorcraft\docs\mcp.md`, `docs\control-protocol.md` |
@@ -32,7 +32,7 @@ Put this `vectorcraft-mcp.json` in the design's working folder:
 {
   "mcpServers": {
     "vectorcraft": {
-      "command": "C:\\Users\\cbrid\\OneDrive\\Documents\\Projects\\vectorcraft\\target\\release\\vectorcraft-cli.exe",
+      "command": "C:\\Users\\cbrid\\code\\helpful-apps\\vectorcraft\\target\\release\\vectorcraft-cli.exe",
       "args": ["mcp", "--connect", "127.0.0.1:7979"]
     }
   }
@@ -42,7 +42,7 @@ Put this `vectorcraft-mcp.json` in the design's working folder:
 Launch from that folder (app first; the MCP server only connects at Claude startup):
 
 ```bat
-start "" "C:\Users\cbrid\OneDrive\Documents\Projects\vectorcraft\target\release\vectorcraft.exe" --control 7979 "My Design.vectorcraft"
+start "" "C:\Users\cbrid\code\helpful-apps\vectorcraft\target\release\vectorcraft.exe" --control 7979 "My Design.vectorcraft"
 claude --mcp-config vectorcraft-mcp.json
 ```
 

@@ -1,5 +1,5 @@
 @echo off
-set "APP=C:\Users\cbrid\OneDrive\Documents\Projects\vectorcraft\target\release\vectorcraft.exe"
+set "APP=C:\Users\cbrid\code\helpful-apps\vectorcraft\target\release\vectorcraft.exe"
 set "WORK=C:\Users\cbrid\OneDrive\Documents\CHANGE ME"
 set "DOC=%WORK%\CHANGE ME.vectorcraft"
 set "PORT=7979"
